@@ -2,32 +2,35 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<title>有穹 Agent 技能生成器 - 网站接入 SKILL.md 一键复制</title>
+<title>有穹 Agent 技能生成器 / Youqiong Agent Skill Generator</title>
 </head>
 <body>
-<h1>有穹 Agent 技能生成器 - 网站接入 SKILL.md 一键复制</h1>
-<p>版本：2.0.4　适用浏览器：Chrome / Edge / Firefox</p>
-<p>输入或打开任意公开网站，插件读取该站 robots.txt 与少量公开页面结构，自动生成可粘贴到 Agent 工具的 SKILL.md 技能说明，并内置合规声明与使用约束。不设服务器，不上传抓取内容。</p>
+<h1>有穹 Agent 技能生成器 - 网站接入 SKILL.md 一键复制 / Youqiong Agent Skill Generator - One-Click SKILL.md</h1>
+<p>版本 / Version: 2.0.4　适用浏览器 / Supported browsers: Chrome / Edge / Firefox</p>
+<p>输入或打开任意公开网站，插件读取该站 robots.txt 与少量公开页面结构，自动生成可粘贴到 Agent 工具的 SKILL.md 技能说明，并内置合规声明与使用约束。不设服务器，不上传抓取内容。<br>
+<span lang="en">Enter or open any public website. The extension reads its robots.txt and a small number of public page structures, then generates a SKILL.md document ready to paste into Agent tools, including compliance statements and usage constraints. No developer server and no upload of fetched content.</span></p>
 
-<h2>核心功能</h2>
+<h2>核心功能 / Key Features</h2>
 <ul>
-<li>遵循 robots.txt（RFC 9309）：Disallow 路径不抓取，遵守 Crawl-delay，未声明时默认 1 秒/次的低频访问。</li>
-<li>只读取首页与最多 4 个同站公开导航页，提取标题、简介、标题结构、公开链接与表单字段名，不读取输入内容。</li>
-<li>生成包含站点定位、公开入口与 Agent 行为约束的 SKILL.md，支持预览、一键复制或下载 .md 文件。</li>
-<li>生成前须阅读并勾选「使用声明与合规承诺」，声明内容一并写入技能文档。</li>
-<li>识别登录/注册入口与需人工验证页面并给出风险提示；最近生成记录仅保存在当前浏览器本地。</li>
+<li>遵循 robots.txt（RFC 9309）：Disallow 路径不抓取，遵守 Crawl-delay，未声明时默认 1 秒/次的低频访问。<br><span lang="en">Respects robots.txt (RFC 9309): skips Disallow paths, honors Crawl-delay, and defaults to a low frequency of one request per second when unspecified.</span></li>
+<li>只读取首页与最多 4 个同站公开导航页，提取标题、简介、标题结构、公开链接与表单字段名，不读取输入内容。<br><span lang="en">Reads only the homepage and up to 4 public same-site navigation pages, extracting titles, descriptions, heading structure, public links, and form field names; never reads user input values.</span></li>
+<li>生成包含站点定位、公开入口与 Agent 行为约束的 SKILL.md，支持预览、一键复制或下载 .md 文件。<br><span lang="en">Generates SKILL.md with site overview, public entry points, and Agent behavior constraints; supports preview, one-click copy, and .md download.</span></li>
+<li>生成前须阅读并勾选「使用声明与合规承诺」，声明内容一并写入技能文档。<br><span lang="en">Requires reading and accepting the "Usage Statement &amp; Compliance Commitment" before generation; the statement is embedded in the output document.</span></li>
+<li>识别登录/注册入口与需人工验证页面并给出风险提示；最近生成记录仅保存在当前浏览器本地。<br><span lang="en">Flags login/registration entries and pages requiring human verification; recent generation history stays only in the local browser.</span></li>
 </ul>
 
-<h2>使用说明</h2>
+<h2>使用说明 / How to Use</h2>
 <ol>
-<li>点击工具栏图标，阅读并勾选「使用声明与合规承诺」。</li>
-<li>打开目标网页后点击「生成」，或手动输入网站地址。</li>
-<li>查看结果并点击「复制 SKILL.md」，或预览后下载为 .md 文件。</li>
+<li>点击工具栏图标，阅读并勾选「使用声明与合规承诺」。<br><span lang="en">Click the toolbar icon and accept the "Usage Statement &amp; Compliance Commitment".</span></li>
+<li>打开目标网页后点击「生成」，或手动输入网站地址。<br><span lang="en">Open the target website and click "Generate", or enter the site URL manually.</span></li>
+<li>查看结果并点击「复制 SKILL.md」，或预览后下载为 .md 文件。<br><span lang="en">Review the result and click "Copy SKILL.md", or preview and download it as a .md file.</span></li>
 </ol>
-<p>安装后无需注册账号。Chrome / Edge 可在扩展管理页开启开发者模式后加载插件目录；Firefox 可在 about:debugging 临时载入 manifest.json。</p>
+<p>安装后无需注册账号。Chrome / Edge 可在扩展管理页开启开发者模式后加载插件目录；Firefox 可在 about:debugging 临时载入 manifest.json。<br>
+<span lang="en">No account or sign-in required. In Chrome / Edge, enable Developer mode on the extensions page and load the unpacked directory; in Firefox, temporarily load manifest.json via about:debugging.</span></p>
 
-<h2>联系我们</h2>
-<p>使用中遇到问题或功能建议，请发送邮件至 861157525@qq.com，我们会在合理期限内回复。</p>
-<p><a href="private.html">阅读隐私政策</a></p>
+<h2>联系我们 / Contact</h2>
+<p>使用中遇到问题或功能建议，请发送邮件至 861157525@qq.com，我们会在合理期限内回复。<br>
+<span lang="en">For issues or feature requests, email 861157525@qq.com. We will reply within a reasonable time.</span></p>
+<p><a href="private.html">阅读隐私政策 / Read Privacy Policy</a></p>
 </body>
 </html>
