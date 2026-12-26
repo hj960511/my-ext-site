@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>DooAll - 任何链接下载器</title>
+</head>
+<body>
+<h1>DooAll - 任何链接下载器</h1>
+<p>版本：2.0.4　适用浏览器：Chrome / Edge / Firefox</p>
+<p>粘贴任意资源链接，插件读取资源字节、嗅探真实文件类型并修正扩展名，再调用浏览器下载器保存为文件。支持图片、视频音频、脚本、样式表、字体、JSON、PDF 及 data: URL。纯本地处理，不上传链接或文件内容。</p>
+
+<h2>核心功能</h2>
+<ul>
+<li>按文件魔数识别 PNG / JPEG / WebP / MP4 / PDF / ZIP / JS / CSS / JSON 等真实类型，结合 Content-Type 与 URL 推断正确扩展名与中文类型标签。</li>
+<li>勾选「以当前网页作为来源页」后使用页面上下文请求，携带真实 Referer 与 Cookie，用于下载防盗链或需登录的资源，失败时回退后台请求。</li>
+<li>自动尝试原始链接、去掉 #hash、解码二次转义链接、去掉图片 CDN 尺寸参数等候选源。</li>
+<li>链接指向 HTML 网页时明确提示，并提供下载页面主图与改用直链下载的快捷操作。</li>
+<li>本地保存最近 20 条下载历史与累计统计，支持重新下载、复制链接、删除与清空。</li>
+</ul>
+
+<h2>使用说明</h2>
+<ol>
+<li>点击工具栏 DooAll 图标打开下载面板，或右键网页、链接、图片选择 DooAll 下载菜单。</li>
+<li>粘贴链接，按需勾选「以当前网页作为来源页」，可填写自定义文件名。</li>
+<li>点击「转换并下载」；大文件超过 32 MB 或受 CORS 限制时可点「直链下载」。</li>
+</ol>
+<p>安装后无需注册账号。Chrome / Edge 可在扩展管理页开启开发者模式后加载插件目录；Firefox 可在 about:debugging 临时载入 manifest.json。</p>
+
+<h2>联系我们</h2>
+<p>使用中遇到问题或功能建议，请发送邮件至 861157525@qq.com，我们会在合理期限内回复。</p>
+<p><a href="private.html">阅读隐私政策</a></p>
+</body>
+</html>
