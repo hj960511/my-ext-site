@@ -1,13 +1,13 @@
 # 浏览器扩展官网与隐私政策页 / Extension Web Homes & Privacy Policies
 
-本仓库为 5 个浏览器扩展提供公开可访问的静态单页面，用于 Chrome Web Store / Edge 加载项商店提交与审核。所有页面均为**中英双语纯文本 HTML**，无外部 CSS、JS、图片或统计依赖，可直接由 GitHub Pages 托管。
+本仓库为 6 个浏览器扩展提供公开可访问的静态单页面，用于 Chrome Web Store / Edge 加载项商店提交与审核。所有页面均为**中英双语纯文本 HTML**，无外部 CSS、JS、图片或统计依赖，可直接由 GitHub Pages 托管。
 
-This repository hosts public static pages for 5 browser extensions, used for Chrome Web Store / Edge Add-ons submission and review. All pages are **bilingual (Chinese + English) plain HTML** with no external CSS, JS, images, or analytics dependencies, served directly by GitHub Pages.
+This repository hosts public static pages for 6 browser extensions, used for Chrome Web Store / Edge Add-ons submission and review. All pages are **bilingual (Chinese + English) plain HTML** with no external CSS, JS, images, or analytics dependencies, served directly by GitHub Pages.
 
 - 站点根地址 / Site root: https://hj960511.github.io/my-ext-site/
 - 部署来源 / Publishing source: `main` 分支根目录 / `main` branch, `/ (root)`
 - 联系邮箱 / Contact: 861157525@qq.com
-- 更新日期 / Last updated: 2026-12-26
+- 更新日期 / Last updated: 2026-12-27
 
 ## 目录结构 / Structure
 
@@ -31,6 +31,9 @@ YouqiongAgentSkill/
 YouqiongQrOpen/
   index.html
   private.html
+OppallView/
+  index.html
+  private.html
 ```
 
 ## 单页面地址与说明 / Page URLs and Descriptions
@@ -42,6 +45,7 @@ YouqiongQrOpen/
 | Webunlink（网址黑名单 / URL Blacklist） | [index.html](https://hj960511.github.io/my-ext-site/Webunlink/index.html) | [private.html](https://hj960511.github.io/my-ext-site/Webunlink/private.html) |
 | YouqiongAgentSkill（有穹 Agent 技能生成器） | [index.html](https://hj960511.github.io/my-ext-site/YouqiongAgentSkill/index.html) | [private.html](https://hj960511.github.io/my-ext-site/YouqiongAgentSkill/private.html) |
 | YouqiongQrOpen（有穹手机打开电脑网址工具） | [index.html](https://hj960511.github.io/my-ext-site/YouqiongQrOpen/index.html) | [private.html](https://hj960511.github.io/my-ext-site/YouqiongQrOpen/private.html) |
+| OppallView（链接直接预览，确认无误再下载） | [index.html](https://hj960511.github.io/my-ext-site/OppallView/index.html) | [private.html](https://hj960511.github.io/my-ext-site/OppallView/private.html) |
 
 ### 1. BookmarkCleaner — 有穹 · 书签失效清理助手 / Youqiong Bookmark Cleaner
 
@@ -72,6 +76,12 @@ YouqiongQrOpen/
 - **index.html**：介绍本地生成二维码、UTF-8 与中等纠错支持、大图展示、复制网址与右键菜单快捷入口，以及不联网、不保存浏览记录的设计。
 - **private.html**：说明当前标签页网址仅用于本地生成二维码、关闭即释放，不使用 `chrome.storage` 或任何持久化存储，不发起网络请求；逐项解释 `tabs`、`contextMenus`、`host_permissions` 权限用途。
 - **EN**: `index.html` describes fully local QR generation, UTF-8 support, large-QR view, URL copy, and the context menu shortcut. `private.html` states that no URLs or history are stored, no network requests are made, and documents each permission.
+
+### 6. OppallView — 链接直接预览，确认无误再下载 / Oppall View
+
+- **index.html**：介绍点击文档 / 音视频链接时接管并中断原下载、在本机内存直接预览、确认后再下载；覆盖 DOCX / PPTX / PDF / XLSX、ZIP / TAR / GZ 压缩包、音视频、CSV / TSV 与文本代码；指出解析全部由原生 JS 在本地完成，并说明历史记录、可执行文件拦截与三步使用方式，附 Chrome / Edge 与 Firefox 安装包下载链接。
+- **private.html**：说明设置存于 `chrome.storage.local`（`settings`）、预览历史存于 `chrome.storage.local`（`history`，最多 300 条），临时预览文件仅驻留内存、关闭标签页或 30 分钟后释放；预览请求以当前登录态向「你点击的文件地址」发起，不经过开发者服务器、不上传文件内容；逐项解释 `storage`、`downloads`、`tabs`、`notifications`、`webRequest`、`host_permissions` 权限用途。
+- **EN**: `index.html` covers link interception that holds back the original download, in-memory local preview, download only after confirmation, supported formats, local-only native-JS parsing, history, and blocked executables. `private.html` documents local-only storage keys (`settings`, `history` max 300), memory-only preview files, requests targeting only the clicked URL, and each permission.
 
 ## 维护说明 / Maintenance
 

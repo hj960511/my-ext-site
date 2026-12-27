@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Oppall View - 隐私政策 / Privacy Policy</title>
+</head>
+<body>
+<h1>Oppall View - 链接直接预览，确认无误再下载 · 隐私政策 / Oppall View - Preview Before You Download · Privacy Policy</h1>
+<p>适用产品 / Product: Oppall View（Chrome / Edge / Firefox）　版本 / Version: 1.0.0</p>
+<p>生效与更新日期 / Effective and last updated: 2026-12-27</p>
+<p><a href="index.html">返回首页 / Back to Home</a></p>
+
+<h2>一、总则 / 1. Scope and General Terms</h2>
+<p>本隐私政策适用于「Oppall View」浏览器扩展。本插件用于在你点击受支持的文档 / 音视频链接时，在浏览器本地内存中解析并直接预览内容，确认无误后再由你决定是否下载保存。本插件不设开发者服务器、不设账号体系，不要求注册或登录，不包含统计、埋点、广告或崩溃上报 SDK。<br>
+<span lang="en">This Privacy Policy applies to the Oppall View browser extension. When you click a supported document or media link, the extension parses and previews it locally in browser memory, and only saves the file if you confirm. It has no developer server, no account system, no registration or sign-in, and no analytics, telemetry, advertising, or crash-reporting SDK.</span></p>
+
+<h2>二、收集与处理的信息 / 2. Information Collected and Processed</h2>
+<p>插件不主动收集可识别个人身份的信息（姓名、手机号、邮箱、身份证号、位置、通讯录等）。运行过程中仅涉及实现功能所必需的最小数据：<br>
+<span lang="en">The extension does not actively collect personally identifiable information (name, phone number, email, ID number, location, contacts, etc.). Only the minimum data needed for the stated functionality is processed:</span></p>
+<ul>
+<li>扩展设置（是否启用接管、接管类型、忽略域名、通知开关等）：存于 chrome.storage.local（键 settings），直到你修改或卸载插件。<br><span lang="en">Settings (interception toggle, types, ignored domains, notification toggle, etc.): stored in chrome.storage.local (key settings) until you change them or uninstall.</span></li>
+<li>预览历史（文件名、扩展名、大小、来源地址、来源域名、预览时间、是否已下载）：存于 chrome.storage.local（键 history，最多 300 条），直到你在历史中删除、清空或卸载插件。<br><span lang="en">Preview history (filename, extension, size, source URL, source domain, preview time, downloaded flag): stored in chrome.storage.local (key history, max 300 entries) until you delete it, clear it, or uninstall.</span></li>
+<li>临时预览文件：仅保存在浏览器内存中，供预览期间使用；关闭预览标签页、关闭浏览器或超过 30 分钟会自动释放，不写入硬盘、不产生磁盘文件。<br><span lang="en">Temporary preview files: held in browser memory only while previewing; released when the preview tab closes, the browser closes, or after 30 minutes; never written to disk.</span></li>
+<li>剪贴板：仅在你点击「复制来源地址」时写入该地址文本，由你与浏览器管理。<br><span lang="en">Clipboard: written only when you click "Copy source URL", containing that URL text, managed by you and the browser.</span></li>
+<li>通知内容：预览被接管后的本地系统提示「正在本地安全预览」，仅在本地展示。<br><span lang="en">Notification content: the local system notice "previewing locally" shown after a preview is intercepted; displayed locally only.</span></li>
+</ul>
+<p>插件不记录你的浏览轨迹，也不读取与预览无关的页面内容。<br>
+<span lang="en">The extension does not record your browsing history and does not read page content unrelated to previewing.</span></p>
+
+<h2>三、信息使用方式 / 3. Use of Information</h2>
+<p>上述信息仅用于提供本插件声明的功能（链接接管、本地预览、确认后下载、历史记录）及操作反馈，不用于广告投放、用户画像、信用评估、模型训练或与功能无关的任何用途。<br>
+<span lang="en">The above information is used solely to provide the declared functionality (link interception, local preview, download on confirmation, history) and operational feedback, not for advertising, profiling, credit scoring, model training, or any unrelated purpose.</span></p>
+
+<h2>四、网络请求与第三方共享 / 4. Network Requests and Third-Party Sharing</h2>
+<p>当你点击受支持的文档 / 音视频链接（或在地址栏直接打开文件地址）时，插件会以你当前浏览器的登录状态（Cookie）向「你点击的那个文件地址」发起一次读取请求，仅用于把文件内容读入本机内存完成预览；该请求与浏览器原本下载该文件时的请求一致，目标地址由你点击的链接决定，不会请求其他地址。请求不经过开发者服务器，不上传文件内容、文件名或预览历史。本插件不出售、出租、共享或转让你的信息给任何第三方，也不使用远程托管代码。<br>
+<span lang="en">When you click a supported document or media link (or open a file URL directly), the extension requests that same file URL once using your browser's current login state (cookies), solely to read the content into local memory for preview; it is the same request the browser would have made to download the file, the target is determined by the link you clicked, and no other address is requested. Requests never pass through a developer server, and no file content, filenames, or preview history are uploaded. We do not sell, rent, share, or transfer your information to any third party, and we do not use remotely hosted code.</span></p>
+
+<h2>五、申请权限及用途 / 5. Permissions and Purposes</h2>
+<ul>
+<li>storage：在本地保存扩展设置（settings）与预览历史（history，最多 300 条）。<br><span lang="en">storage: saves extension settings (settings) and preview history (history, max 300 entries) locally.</span></li>
+<li>downloads：识别浏览器产生的文档下载任务，命中受支持类型时取消原下载、改走本地预览（可在设置中关闭）；在你点击「下载文件」时保存文件。<br><span lang="en">downloads: detects browser download tasks for documents, cancels the original download and diverts to local preview when a supported type matches (can be turned off in settings); saves the file when you click "Download file".</span></li>
+<li>tabs：打开本地预览标签页，并在工具栏图标上显示可接管链接数量。<br><span lang="en">tabs: opens the local preview tab and shows the number of interceptable links on the toolbar icon.</span></li>
+<li>notifications：预览被接管后在系统通知区域给出本地提示（可在设置中关闭）。<br><span lang="en">notifications: shows a local notice after a preview is intercepted (can be turned off in settings).</span></li>
+<li>webRequest：仅用于读取 iframe 地址返回的 Content-Disposition 响应头，以识别嵌在页面弹窗里、不带扩展名的附件下载请求；不读取、不记录请求内容。<br><span lang="en">webRequest: only reads the Content-Disposition response header of iframe requests to identify attachment downloads embedded in page pop-ups without a file extension; request content is neither read nor recorded.</span></li>
+<li>host_permissions（http://* 与 https://*）：读取你点击的文件链接（需携带登录状态），并在网页上识别可预览链接、展示悬浮标记。<br><span lang="en">host_permissions (http://* and https://*): reads the file URL you clicked (with your login state) and identifies previewable links on pages to show the hover badge.</span></li>
+</ul>
+
+<h2>六、数据管理与删除 / 6. Data Management and Deletion</h2>
+<p>在独立工作台的「历史记录」页可查看全部预览记录并点击单条删除，或在「历史记录」/「设置」页点击「清空历史」删除全部本地历史；临时预览文件随预览标签页关闭、浏览器关闭或超时自动释放。在浏览器扩展管理页卸载本插件，或清除浏览器扩展数据，即可移除本机保存的全部本地数据。如有疑问，可发邮件至 861157525@qq.com。<br>
+<span lang="en">The workbench's History page lists all preview records with per-entry delete, and "Clear history" on the History or Settings page removes all local history; temporary preview files are released when the preview tab closes, the browser closes, or the timeout passes. Uninstalling the extension or clearing extension data removes all local data. Questions: 861157525@qq.com.</span></p>
+
+<h2>七、数据安全、未成年人保护与政策更新 / 7. Security, Children's Privacy and Policy Updates</h2>
+<p>本插件不设服务器、不向开发者传输数据，不存在服务器端泄露风险；本地数据受浏览器扩展隔离机制与系统账户权限保护。文档解析在独立的扩展页面中运行；对提取出的文本与 HTML 片段转义后再渲染，不执行文件内容中的脚本、宏或外部链接；可执行文件与脚本类型直接拒绝预览。本插件不面向未满 14 周岁儿童单独提供服务，不有意收集未成年人个人信息。政策如有更新将在本页面发布并更新生效日期。疑问、意见或投诉请联系 861157525@qq.com，我们会在合理期限内答复。<br>
+<span lang="en">The extension has no server and does not transmit data to the developer, so there is no server-side breach risk; local data is protected by browser extension isolation and your OS account permissions. Document parsing runs in an isolated extension page; extracted text and HTML fragments are escaped before rendering, scripts, macros, or external links in file content are not executed, and executable or script files are blocked from preview. This extension is not directed to children under 14 and does not knowingly collect children's personal information. Updates will be posted on this page with a revised effective date. For questions, feedback, or complaints, contact 861157525@qq.com; we will respond within a reasonable time.</span></p>
+</body>
+</html>

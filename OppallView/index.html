@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Oppall View - 链接直接预览，确认无误再下载 / Preview Links Before Download</title>
+</head>
+<body>
+<h1>Oppall View - 链接直接预览，确认无误再下载 / Oppall View - Preview Before You Download</h1>
+<p>版本 / Version: 1.0.0　适用浏览器 / Supported browsers: Chrome / Edge / Firefox</p>
+<p>打开 Word、PPT、PDF、Excel、ZIP / TAR / GZ 压缩包、文本与代码、视频、音频链接时，先在浏览器本地直接预览，确认无误再下载。接管原下载，预览阶段不写入磁盘，不上传任何文件内容。<br>
+<span lang="en">Open Word, PPT, PDF, Excel, ZIP / TAR / GZ archives, text, code, video, and audio links and preview them locally in your browser before saving. The original download is held back, nothing is written to disk during preview, and no file content is uploaded.</span></p>
+
+<h2>核心功能 / Key Features</h2>
+<ul>
+<li>点击受支持的文档 / 音视频链接时自动接管，中断浏览器原下载，在新标签页直接本地预览；确认内容后点击「下载文件」才保存到磁盘。<br><span lang="en">Intercepts supported document and media links, holds back the browser's original download, and renders them locally in a new tab; only clicking "Download file" after you confirm saves the file to disk.</span></li>
+<li>覆盖办公文档（DOCX / PPTX / PDF / XLSX）、压缩包（ZIP / TAR / GZ / TGZ）、音视频（MP4 / M4V / WEBM / MOV / OGV / MP3 / WAV / M4A / AAC / OGG / FLAC）、CSV / TSV 与文本代码（TXT / MD / LOG / JSON / XML / YAML / HTML / CSS / SQL / PY / JAVA / RTF 等）。<br><span lang="en">Covers office documents (DOCX / PPTX / PDF / XLSX), archives (ZIP / TAR / GZ / TGZ), video and audio (MP4 / M4V / WEBM / MOV / OGV / MP3 / WAV / M4A / AAC / OGG / FLAC), CSV / TSV, and text or code (TXT / MD / LOG / JSON / XML / YAML / HTML / CSS / SQL / PY / JAVA / RTF, etc.).</span></li>
+<li>全部解析由扩展内置的原生 JavaScript 在本机浏览器内完成，不加载第三方库、云端服务或外部字体。<br><span lang="en">All parsing is done by native JavaScript built into the extension, inside your browser; no third-party libraries, cloud services, or external fonts are loaded.</span></li>
+<li>压缩包可查看目录树与条目大小、搜索文件名，并直接预览包内文档 / 图片 / 音视频 / 文本，也可单独保存条目。<br><span lang="en">Archives show a directory tree with entry sizes and filename search, and let you preview entries (documents, images, audio/video, text) or save individual entries.</span></li>
+<li>预览阶段文件仅驻留内存，不写入磁盘；文档中的宏、脚本、外部链接与内嵌对象不执行，HTML 与可执行文件（exe / dll / msi / bat / cmd / ps1 / sh / vbs / js 等）直接阻止预览。<br><span lang="en">During preview, files stay in memory only and are never written to disk; document macros, scripts, external links, and embedded objects are not executed, and HTML or executable files (exe / dll / msi / bat / cmd / ps1 / sh / vbs / js, etc.) are blocked from preview.</span></li>
+<li>本地保存最近 300 条预览历史（文件名、类型、大小、来源地址、时间、是否已下载），可复制来源地址、单条删除或一键清空。<br><span lang="en">Keeps the last 300 preview records locally (filename, type, size, source URL, time, downloaded flag), with copy-source-URL, delete-one, and clear-all actions.</span></li>
+</ul>
+
+<h2>使用说明 / How to Use</h2>
+<ol>
+<li>安装后在扩展菜单把 Oppall View 固定到工具栏，并刷新已打开的网页；鼠标悬停在可预览链接上会出现「Oppall View 预览」标记。<br><span lang="en">After installing, pin Oppall View to the toolbar and refresh open pages; hovering a previewable link shows the "Oppall View" badge.</span></li>
+<li>正常点击网页里的文档 / 音视频链接，或在地址栏直接打开文件地址：扩展中断原下载并打开本地预览页。<br><span lang="en">Click a document or media link as usual, or open a file URL directly: the extension holds back the original download and opens the local preview page.</span></li>
+<li>确认内容无误后点击预览页右上角「下载文件」保存到本机；点击工具栏图标打开独立工作台，查看预览历史、来源地址与接管设置。<br><span lang="en">When the content looks right, click "Download file" at the top right of the preview page to save it; click the toolbar icon to open the workbench for preview history, source URLs, and interception settings.</span></li>
+</ol>
+<p>安装后无需注册账号。Chrome / Edge 可在扩展管理页开启开发者模式后拖入签名 CRX3 安装包，或解压 ZIP 后加载插件目录；Firefox 可在 about:debugging 临时载入 .xpi / manifest.json，开发者版或 ESR 可关闭签名校验后长期安装。<br>
+<span lang="en">No account or sign-in required. In Chrome / Edge, enable Developer mode on the extensions page and drag in the signed CRX3 package, or load the unpacked ZIP directory; in Firefox, temporarily load the .xpi / manifest.json via about:debugging, or disable signature enforcement in Developer Edition / ESR for a persistent install.</span></p>
+<p>安装包下载 / Downloads: <a href="https://oss.youqiong.net/oppall-view/downloads/oppall-view-chrome-1.0.0.crx">Chrome / Edge 版（.crx）</a> · <a href="https://oss.youqiong.net/oppall-view/downloads/oppall-view-firefox-1.0.0.xpi">Firefox 版（.xpi）</a></p>
+
+<h2>联系我们 / Contact</h2>
+<p>使用中遇到问题或功能建议，请发送邮件至 861157525@qq.com，我们会在合理期限内回复。<br>
+<span lang="en">For issues or feature requests, email 861157525@qq.com. We will reply within a reasonable time.</span></p>
+<p><a href="private.html">阅读隐私政策 / Read Privacy Policy</a></p>
+</body>
+</html>
